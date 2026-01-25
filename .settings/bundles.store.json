@@ -13,14 +13,6 @@
       "version": "14.3.1+st.2"
     },
     {
-      "name": "stm32cubemx1",
-      "version": "^6.16.1"
-    },
-    {
-      "name": "node",
-      "version": "^22.19.0+st.2"
-    },
-    {
       "name": "st-arm-clangd",
       "version": "^19.1.2+st.3"
     },
@@ -55,6 +47,14 @@
     {
       "name": "rtos-proxy",
       "version": "^0.17.0+st.3"
+    },
+    {
+      "name": "stm32cubemx1",
+      "version": "^6.16.1"
+    },
+    {
+      "name": "node",
+      "version": "^22.19.0+st.2"
     }
   ]
 }
