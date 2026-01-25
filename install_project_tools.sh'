@@ -1,3 +1,0 @@
-curl https://developer.st.com/bundles/install/install.sh | bash -
-
-export CUBE_BUNDLE_REGISTRY=http://192.168.68.64:5031
